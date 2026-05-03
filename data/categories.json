@@ -1,0 +1,13 @@
+{
+  "categories": [
+    { "id": "s-shirt", "name": "S-Shirt", "slug": "s-shirt" },
+    { "id": "l-shirt", "name": "L-Shirt", "slug": "l-shirt" },
+    { "id": "shorts", "name": "Shorts", "slug": "shorts" },
+    { "id": "crewneck", "name": "Crewneck", "slug": "crewneck" },
+    { "id": "halfzip-fullzip", "name": "HalfZip & FullZip", "slug": "halfzip-fullzip" },
+    { "id": "hoodie", "name": "Hoodie", "slug": "hoodie" },
+    { "id": "sweatpants", "name": "Sweatpants", "slug": "sweatpants" },
+    { "id": "kids", "name": "Kids", "slug": "kids" }
+  ],
+  "collections": ["2025", "2024", "2023", "2022", "2021", "2020", "2019", "kids"]
+}
