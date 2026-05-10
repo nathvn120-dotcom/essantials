@@ -23,7 +23,7 @@ export default function Footer() {
             </h3>
             <ul className="space-y-3">
               {[
-                { label: "Home", href: "/" },
+                { label: "Accueil", href: "/" },
                 { label: "Catalogue", href: "/catalogue/s-shirt" },
                 { label: "Collections", href: "/collections/2025" },
                 { label: "Tous les produits", href: "/products" },
@@ -49,16 +49,8 @@ export default function Footer() {
               Pour passer commande, contactez-nous directement :
             </p>
             <div className="space-y-3">
-              <a
-                href="https://instagram.com/essantials"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block text-sm text-[#f0ede8] hover:text-[#c8b49a] transition-colors font-inter"
-              >
-                Instagram: @essantials
-              </a>
               <p className="text-sm text-[#f0ede8] font-inter">
-                Snapchat: @essantials
+                Snapchat: n2k.xi
               </p>
             </div>
           </div>

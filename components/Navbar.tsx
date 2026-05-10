@@ -61,7 +61,7 @@ export default function Navbar() {
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-10">
             <Link href="/" className={navLinkClass}>
-              HOME
+              ACCUEIL
             </Link>
 
             {/* Catalogue dropdown */}
@@ -129,7 +129,7 @@ export default function Navbar() {
             </div>
 
             <Link href="/products" className={navLinkClass}>
-              PRODUCTS
+              PRODUITS
             </Link>
           </div>
 
@@ -160,7 +160,7 @@ export default function Navbar() {
               className="md:hidden bg-[#0a0a0a] border-t border-[#1a1a1a] overflow-hidden"
             >
               <div className="px-6 py-6 space-y-4">
-                <Link href="/" onClick={() => setMobileOpen(false)} className="block text-xs tracking-[0.25em] text-[#f0ede8]">HOME</Link>
+                <Link href="/" onClick={() => setMobileOpen(false)} className="block text-xs tracking-[0.25em] text-[#f0ede8]">ACCUEIL</Link>
                 <div>
                   <p className="text-xs tracking-[0.25em] text-[#c8b49a] mb-3">CATALOGUE</p>
                   <div className="pl-4 space-y-3">
@@ -181,7 +181,7 @@ export default function Navbar() {
                     ))}
                   </div>
                 </div>
-                <Link href="/products" onClick={() => setMobileOpen(false)} className="block text-xs tracking-[0.25em] text-[#f0ede8]">PRODUCTS</Link>
+                <Link href="/products" onClick={() => setMobileOpen(false)} className="block text-xs tracking-[0.25em] text-[#f0ede8]">PRODUITS</Link>
               </div>
             </motion.div>
           )}

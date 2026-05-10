@@ -14,13 +14,13 @@ interface Product {
 export default function ProductCard({ product }: { product: Product }) {
   return (
     <Link href={`/products/${product.slug}`} className="group block">
-      <div className="relative aspect-[3/4] bg-[#111111] overflow-hidden mb-4">
+      <div className="relative aspect-[3/4] bg-[#0a0a0a] overflow-hidden mb-4">
         {product.coverImage ? (
           <Image
             src={product.coverImage}
             alt={product.name}
             fill
-            className="object-cover group-hover:scale-105 transition-transform duration-700"
+            className="object-contain group-hover:scale-105 transition-transform duration-700"
           />
         ) : (
           <div className="absolute inset-0 flex items-center justify-center">

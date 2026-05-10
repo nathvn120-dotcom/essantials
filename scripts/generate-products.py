@@ -13,7 +13,7 @@ OUTPUT_FILE = ROOT_DIR / "data" / "products.json"
 
 IGNORED_SLUGS = {"all-item-catalogue", "discord", "nba"}
 
-DEFAULT_SIZES = ["XS", "S", "M", "L", "XL", "XXL"]
+DEFAULT_SIZES = ["XXS", "XS", "S", "M", "L", "XL", "XXL"]
 
 
 def detect_category(name: str, slug: str) -> str:

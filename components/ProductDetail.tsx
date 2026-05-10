@@ -41,13 +41,13 @@ export default function ProductDetail({ product }: { product: Product }) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
           {/* Gallery */}
           <div className="space-y-3">
-            <div className="relative aspect-[3/4] bg-[#111111] overflow-hidden">
+            <div className="relative aspect-[3/4] bg-[#0a0a0a] overflow-hidden">
               {allImages[currentImage] ? (
                 <Image
                   src={allImages[currentImage]}
                   alt={product.name}
                   fill
-                  className="object-cover"
+                  className="object-contain"
                   priority
                 />
               ) : (
@@ -62,7 +62,7 @@ export default function ProductDetail({ product }: { product: Product }) {
                   <button
                     key={i}
                     onClick={() => setCurrentImage(i)}
-                    className={`relative aspect-square bg-[#111111] overflow-hidden border-2 transition-colors ${
+                    className={`relative aspect-square bg-[#0a0a0a] overflow-hidden border-2 transition-colors ${
                       i === currentImage
                         ? "border-[#c8b49a]"
                         : "border-transparent hover:border-[#333]"
@@ -72,7 +72,7 @@ export default function ProductDetail({ product }: { product: Product }) {
                       src={img}
                       alt={`${product.name} ${i + 1}`}
                       fill
-                      className="object-cover"
+                      className="object-contain"
                     />
                   </button>
                 ))}
@@ -121,6 +121,10 @@ export default function ProductDetail({ product }: { product: Product }) {
                     </button>
                   ))}
                 </div>
+                <p className="text-[#555] text-[11px] leading-relaxed mt-4 font-inter">
+                  📏 Voir le guide des tailles dans les images du produit.<br />
+                  Les tailles et mesures affichées sur le guide sont les seules disponibles.
+                </p>
               </div>
             )}
 

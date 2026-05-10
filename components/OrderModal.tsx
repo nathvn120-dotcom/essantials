@@ -48,20 +48,9 @@ export default function OrderModal({ isOpen, onClose, productName }: OrderModalP
             </p>
 
             <div className="space-y-2">
-              <a
-                href="https://instagram.com/essantials"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 border border-[#1a1a1a] hover:border-[#c8b49a]/50 transition-colors group"
-              >
-                <span className="font-inter text-sm text-[#f0ede8] group-hover:text-[#c8b49a] transition-colors">
-                  Instagram: @essantials
-                </span>
-                <span className="text-[#c8b49a] text-sm">→</span>
-              </a>
               <div className="flex items-center justify-between p-4 border border-[#1a1a1a]">
                 <span className="font-inter text-sm text-[#f0ede8]">
-                  Snapchat: @essantials
+                  Snapchat: n2k.xi
                 </span>
               </div>
             </div>
