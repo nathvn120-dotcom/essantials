@@ -1,0 +1,448 @@
+{
+  "completed": {
+    "all-item-catalogue": {
+      "count": 15,
+      "at": "2026-05-10T13:15:56"
+    },
+    "discord": {
+      "count": 1,
+      "at": "2026-05-10T13:15:57"
+    },
+    "nba": {
+      "count": 34,
+      "at": "2026-05-10T13:15:59"
+    },
+    "25sp-zip-hoodie-metallic-logo": {
+      "count": 27,
+      "at": "2026-05-10T13:16:01"
+    },
+    "25sp-hoodie-metallic-logo": {
+      "count": 27,
+      "at": "2026-05-10T13:16:03"
+    },
+    "25sp-relaxed-pants": {
+      "count": 29,
+      "at": "2026-05-10T13:16:05"
+    },
+    "25sp-sweatpants-metallic-logo": {
+      "count": 25,
+      "at": "2026-05-10T13:16:07"
+    },
+    "25sp-shorts-metallic-logo": {
+      "count": 17,
+      "at": "2026-05-10T13:16:09"
+    },
+    "25sp-sshirt-metallic-logo": {
+      "count": 15,
+      "at": "2026-05-10T13:16:11"
+    },
+    "25as-zip-hoodie": {
+      "count": 20,
+      "at": "2026-05-10T13:16:12"
+    },
+    "25as-hoodie": {
+      "count": 14,
+      "at": "2026-05-10T13:16:14"
+    },
+    "25as-sweatpants": {
+      "count": 10,
+      "at": "2026-05-10T13:16:16"
+    },
+    "25as-sshirt": {
+      "count": 26,
+      "at": "2026-05-10T13:16:17"
+    },
+    "25as-shorts": {
+      "count": 12,
+      "at": "2026-05-10T13:16:19"
+    },
+    "25ss-24fw-hoodie": {
+      "count": 24,
+      "at": "2026-05-10T13:16:21"
+    },
+    "25ss-24fw-sweatpants": {
+      "count": 24,
+      "at": "2026-05-10T13:16:22"
+    },
+    "25ss-24fw-sshirt": {
+      "count": 17,
+      "at": "2026-05-10T13:16:24"
+    },
+    "24fw-classic-hoodies-480gsm-fleece": {
+      "count": 21,
+      "at": "2026-05-10T13:16:26"
+    },
+    "24fw-state-hoodie-480gsm-fleece": {
+      "count": 23,
+      "at": "2026-05-10T13:16:27"
+    },
+    "24fw-crewneck-sweatshirt-480gsm-fleece": {
+      "count": 14,
+      "at": "2026-05-10T13:16:29"
+    },
+    "24fw-state-crewneck-480gsm-fleece": {
+      "count": 16,
+      "at": "2026-05-10T13:16:31"
+    },
+    "24fw-sweatpants-480gsm-fleece": {
+      "count": 14,
+      "at": "2026-05-10T13:16:32"
+    },
+    "24fw-state-sweatpants-480gsm-fleece": {
+      "count": 20,
+      "at": "2026-05-10T13:16:34"
+    },
+    "24fw-t-shirt": {
+      "count": 33,
+      "at": "2026-05-10T13:16:36"
+    },
+    "24fw-shorts-480gsm-fleece": {
+      "count": 27,
+      "at": "2026-05-10T13:16:44"
+    },
+    "24su-basic-tee": {
+      "count": 10,
+      "at": "2026-05-10T13:16:46"
+    },
+    "24su-nylon-fleece-hoodie-drop-2": {
+      "count": 19,
+      "at": "2026-05-10T13:16:47"
+    },
+    "24su-hoodie-drop-2": {
+      "count": 20,
+      "at": "2026-05-10T13:17:00"
+    },
+    "24su-sweatpants-drop-2": {
+      "count": 17,
+      "at": "2026-05-10T13:17:03"
+    },
+    "24su-s-shirt-drop-2": {
+      "count": 18,
+      "at": "2026-05-10T13:17:05"
+    },
+    "24su-heavy-t-shirt-drop-2": {
+      "count": 18,
+      "at": "2026-05-10T13:17:06"
+    },
+    "24su-running-shorts-drop-2": {
+      "count": 17,
+      "at": "2026-05-10T13:17:08"
+    },
+    "24ss-nylon-fleece-hoodie": {
+      "count": 32,
+      "at": "2026-05-10T13:17:10"
+    },
+    "24ss-sshirt": {
+      "count": 28,
+      "at": "2026-05-10T13:17:12"
+    },
+    "24ss-heavy-t-shirt": {
+      "count": 26,
+      "at": "2026-05-10T13:17:14"
+    },
+    "24ss-running-shorts": {
+      "count": 22,
+      "at": "2026-05-10T13:17:21"
+    },
+    "24ss-shorts": {
+      "count": 24,
+      "at": "2026-05-10T13:17:24"
+    },
+    "24ss-hoodie": {
+      "count": 29,
+      "at": "2026-05-10T13:17:25"
+    },
+    "24ss-crewneck-sweathirts": {
+      "count": 29,
+      "at": "2026-05-10T13:17:29"
+    },
+    "24ss-sweatpants": {
+      "count": 24,
+      "at": "2026-05-10T13:17:30"
+    },
+    "23fw-cloud-collection-sshirt": {
+      "count": 30,
+      "at": "2026-05-10T13:17:39"
+    },
+    "23fw-cloud-collection-shorts": {
+      "count": 21,
+      "at": "2026-05-10T13:17:41"
+    },
+    "23fw-cloud-hoodie": {
+      "count": 58,
+      "at": "2026-05-10T13:17:43"
+    },
+    "23fw-sweatshirt-crewneck": {
+      "count": 51,
+      "at": "2026-05-10T13:17:45"
+    },
+    "23fw-cloud-sweatpants": {
+      "count": 54,
+      "at": "2026-05-10T13:17:47"
+    },
+    "2023black-core-hoodie-crewneck-sweatpants": {
+      "count": 80,
+      "at": "2026-05-10T13:17:49"
+    },
+    "2023black-core-sshirt-lshirt-shorts": {
+      "count": 55,
+      "at": "2026-05-10T13:17:52"
+    },
+    "23ss-hoodie": {
+      "count": 49,
+      "at": "2026-05-10T13:18:42"
+    },
+    "ss23-crewneck-sweatshirt": {
+      "count": 19,
+      "at": "2026-05-10T13:19:11"
+    },
+    "23ss-sweatpants": {
+      "count": 37,
+      "at": "2026-05-10T13:20:12"
+    },
+    "23ss-sshirt-essentials-rubber-logo-short-sleeve-t-shirt": {
+      "count": 29,
+      "at": "2026-05-10T13:20:35"
+    },
+    "ss23-l-shirt": {
+      "count": 12,
+      "at": "2026-05-10T13:20:45"
+    },
+    "23ss-shorts": {
+      "count": 43,
+      "at": "2026-05-10T13:21:38"
+    },
+    "22fw-polor-fleece-jackets-half-zip-or-full-zip": {
+      "count": 35,
+      "at": "2026-05-10T13:22:04"
+    },
+    "2022fw-hoodie-essentials-fear-of-god-made-in-china-version": {
+      "count": 43,
+      "at": "2026-05-10T13:22:59"
+    },
+    "2022fw-crewneck-sweatshirt": {
+      "count": 31,
+      "at": "2026-05-10T13:23:00"
+    },
+    "22fw-sweatpants": {
+      "count": 29,
+      "at": "2026-05-10T13:23:43"
+    },
+    "2022fw-short-sleeve-t-shirt-men": {
+      "count": 40,
+      "at": "2026-05-10T13:24:56"
+    },
+    "2022fw-short-sleeve-t-shirt-women": {
+      "count": 28,
+      "at": "2026-05-10T13:25:47"
+    },
+    "2022fw-shorts": {
+      "count": 38,
+      "at": "2026-05-10T13:26:50"
+    },
+    "2022ss-hoodie-front-back-black-velvety-letter": {
+      "count": 40,
+      "at": "2026-05-10T13:28:08"
+    },
+    "2022ss-crewneck-front-back-velvety-print": {
+      "count": 19,
+      "at": "2026-05-10T13:28:38"
+    },
+    "2022ss-sweatpants-black-velevty-print": {
+      "count": 27,
+      "at": "2026-05-10T13:29:23"
+    },
+    "22ss-relaxed-pants": {
+      "count": 25,
+      "at": "2026-05-10T13:30:01"
+    },
+    "2022ss-t-shirt-front-back-velvety-black-print": {
+      "count": 25,
+      "at": "2026-05-10T13:30:49"
+    },
+    "2022ss-long-slv-t-shirt-front-back-velvety-letter": {
+      "count": 18,
+      "at": "2026-05-10T13:31:30"
+    },
+    "2022ss-shorts-black-velvety": {
+      "count": 21,
+      "at": "2026-05-10T13:32:02"
+    },
+    "1977-hoodie-2022ss": {
+      "count": 33,
+      "at": "2026-05-10T13:33:07"
+    },
+    "1977-crewneck-sweatshirt-2022ss": {
+      "count": 37,
+      "at": "2026-05-10T13:34:22"
+    },
+    "1977-sweatpants-2022ss": {
+      "count": 22,
+      "at": "2026-05-10T13:34:56"
+    },
+    "2022ss-1977-relaxed-pants": {
+      "count": 18,
+      "at": "2026-05-10T13:35:32"
+    },
+    "1977-t-shirt-2022ss": {
+      "count": 15,
+      "at": "2026-05-10T13:35:58"
+    },
+    "1977-long-slv-t-shirt-2022ss": {
+      "count": 13,
+      "at": "2026-05-10T13:36:22"
+    },
+    "1977-shorts-22ss-short": {
+      "count": 33,
+      "at": "2026-05-10T13:37:30"
+    },
+    "2022ss-hoodie-front-white-velvety-letter": {
+      "count": 33,
+      "at": "2026-05-10T13:38:31"
+    },
+    "2022ss-crewneck-sweatshirt-front-white-velvety-letter": {
+      "count": 20,
+      "at": "2026-05-10T13:39:07"
+    },
+    "2022ss-sweatpants-white-velevty-print": {
+      "count": 35,
+      "at": "2026-05-10T13:40:06"
+    },
+    "2022ss-t-shirt-front-white-velvety-letter": {
+      "count": 18,
+      "at": "2026-05-10T13:40:33"
+    },
+    "2022ss-long-sleeve-t-shirt-front-white-velvety-letter": {
+      "count": 29,
+      "at": "2026-05-10T13:41:37"
+    },
+    "2022ss-shorts-front-white-velvety-letter": {
+      "count": 26,
+      "at": "2026-05-10T13:42:18"
+    },
+    "2021ss-core-collection-hoodie-21ss-corehoodie": {
+      "count": 26,
+      "at": "2026-05-10T13:43:01"
+    },
+    "2021ss-core-collection-sweatpants": {
+      "count": 13,
+      "at": "2026-05-10T13:43:25"
+    },
+    "2021ss-hoodie-21ss-hoodie": {
+      "count": 34,
+      "at": "2026-05-10T13:44:31"
+    },
+    "half-zip-hoodie-2021ss-2020ss": {
+      "count": 18,
+      "at": "2026-05-10T13:45:18"
+    },
+    "2021ss-ess-crewneck-sweatshirt-21ss-sweatshirt": {
+      "count": 20,
+      "at": "2026-05-10T13:45:57"
+    },
+    "2021ss-t-shirt-short-sleeve-21ss-sshirt": {
+      "count": 23,
+      "at": "2026-05-10T13:46:43"
+    },
+    "2021ss-long-slv-t-shirt-21ss-lshirt": {
+      "count": 17,
+      "at": "2026-05-10T13:47:16"
+    },
+    "2021ss-shorts-essentials": {
+      "count": 15,
+      "at": "2026-05-10T13:47:43"
+    },
+    "2021ss-sweatpants-21ss-sweatpants": {
+      "count": 33,
+      "at": "2026-05-10T13:48:46"
+    },
+    "2020ss-hoodie-essentials-20ss-hoodie": {
+      "count": 49,
+      "at": "2026-05-10T13:50:42"
+    },
+    "2020ss-ess-full-zip-hoodie": {
+      "count": 34,
+      "at": "2026-05-10T13:52:00"
+    },
+    "2020ss-half-zip-sweatshirt": {
+      "count": 25,
+      "at": "2026-05-10T13:52:59"
+    },
+    "2020ss-crewneck-sweatshirts-essentials-20ss-sweatshirt": {
+      "count": 24,
+      "at": "2026-05-10T13:53:53"
+    },
+    "2020ss-sweatpants-essentials-20ss-sweatpants": {
+      "count": 36,
+      "at": "2026-05-10T13:55:02"
+    },
+    "2020ss-short-sleeve-t-shirt-essentials-20ss-sshirt": {
+      "count": 17,
+      "at": "2026-05-10T13:55:37"
+    },
+    "2020ss-shorts-essentials-20ss-shorts": {
+      "count": 17,
+      "at": "2026-05-10T13:56:12"
+    },
+    "2019-hoodie-19ss-hoodie": {
+      "count": 21,
+      "at": "2026-05-10T13:56:47"
+    },
+    "2019-ess-crewneck-sweatshirt-19ss-sweatshirt": {
+      "count": 20,
+      "at": "2026-05-10T13:57:22"
+    },
+    "2019-t-shirt-19ss-sshirt": {
+      "count": 18,
+      "at": "2026-05-10T13:57:54"
+    },
+    "2020ss-long-slv-t-shirt-20ss-lshirt": {
+      "count": 16,
+      "at": "2026-05-10T13:58:24"
+    },
+    "2019-ess-patch-pants-19ss-patchpants": {
+      "count": 25,
+      "at": "2026-05-10T13:59:07"
+    },
+    "2019-fg-t-shirt": {
+      "count": 13,
+      "at": "2026-05-10T13:59:31"
+    },
+    "2021ss-union-x-fog-hoodie-sweatpants": {
+      "count": 24,
+      "at": "2026-05-10T14:00:17"
+    },
+    "2021ss-union-x-fog-t-shirt-shorts": {
+      "count": 24,
+      "at": "2026-05-10T14:01:01"
+    },
+    "kids-hoodie": {
+      "count": 24,
+      "at": "2026-05-10T14:01:56"
+    },
+    "kids-crewneck-sweatshirt": {
+      "count": 25,
+      "at": "2026-05-10T14:02:55"
+    },
+    "kids-sweatpants": {
+      "count": 21,
+      "at": "2026-05-10T14:03:36"
+    },
+    "22ss-kids-hoodie": {
+      "count": 25,
+      "at": "2026-05-10T14:04:17"
+    },
+    "22ss-kids-sweatpants": {
+      "count": 17,
+      "at": "2026-05-10T14:04:53"
+    },
+    "22ss-kids-t-shirt": {
+      "count": 8,
+      "at": "2026-05-10T14:05:09"
+    },
+    "22ss-kids-shorts": {
+      "count": 5,
+      "at": "2026-05-10T14:05:18"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(if \\(-not \\(Test-Path \"C:\\\\Users\\\\nathv\\\\essantials\\\\scripts\"\\)\\) { \"MISSING\" } else { Get-ChildItem \"C:\\\\Users\\\\nathv\\\\essantials\\\\scripts\" })",
+      "PowerShell(Get-Process *)",
+      "Bash(python *)"
+    ]
+  }
+}
