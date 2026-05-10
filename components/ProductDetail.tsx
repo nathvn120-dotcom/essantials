@@ -128,10 +128,21 @@ export default function ProductDetail({ product }: { product: Product }) {
               </div>
             )}
 
+            {/* Minimum order notice */}
+            <div className="border border-[#1a1a1a] p-4 mb-6">
+              <p className="text-[#c8b49a] text-[9px] tracking-[0.3em] font-inter mb-2">
+                POLITIQUE DE COMMANDE
+              </p>
+              <p className="text-[#555] text-[11px] leading-relaxed font-inter">
+                Commande minimum : 1 ensemble complet (haut + bas) ou 2 articles minimum.
+                Contactez-nous sur Snapchat : <span className="text-[#f0ede8]">n2k.xi</span>
+              </p>
+            </div>
+
             {/* CTA */}
             <button
               onClick={() => setModalOpen(true)}
-              className="border border-[#c8b49a] text-[#c8b49a] py-4 text-[10px] tracking-[0.4em] font-inter hover:bg-[#c8b49a] hover:text-[#0a0a0a] transition-all duration-300 mt-auto"
+              className="border border-[#c8b49a] text-[#c8b49a] py-4 text-[10px] tracking-[0.4em] font-inter hover:bg-[#c8b49a] hover:text-[#0a0a0a] transition-all duration-300"
             >
               COMMANDER
             </button>

@@ -23,3 +23,16 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: marquee 28s linear infinite;
+  display: inline-flex;
+  will-change: transform;
+}
+.ticker-track:hover {
+  animation-play-state: paused;
+}

@@ -43,16 +43,41 @@ export default function OrderModal({ isOpen, onClose, productName }: OrderModalP
               {productName}
             </h2>
 
-            <p className="text-[#666] text-sm leading-relaxed mb-8 font-inter">
-              Pour commander ce produit, contactez-nous directement sur Instagram ou Snapchat avec le nom du produit et votre taille souhaitée.
-            </p>
+            {/* Minimum order policy */}
+            <div className="border border-[#c8b49a]/20 bg-[#c8b49a]/5 p-4 mb-6">
+              <p className="text-[#c8b49a] text-[9px] tracking-[0.3em] font-inter mb-2">
+                COMMANDE MINIMUM
+              </p>
+              <p className="text-[#888] text-[11px] leading-relaxed font-inter">
+                Pour passer commande, vous devez sélectionner{" "}
+                <span className="text-[#f0ede8]">minimum 2 articles</span>{" "}
+                (exemple : 1 hoodie + 1 sweatpants).
+              </p>
+            </div>
 
-            <div className="space-y-2">
-              <div className="flex items-center justify-between p-4 border border-[#1a1a1a]">
-                <span className="font-inter text-sm text-[#f0ede8]">
-                  Snapchat: n2k.xi
-                </span>
-              </div>
+            {/* Steps */}
+            <div className="space-y-3 mb-6">
+              {[
+                "Choisissez minimum 2 articles dans le catalogue",
+                "Notez les références, coloris et tailles",
+                "Envoyez-nous vos articles sur Snapchat",
+                "On confirme disponibilité et prix total",
+              ].map((step, i) => (
+                <div key={i} className="flex items-start gap-3">
+                  <span className="font-cormorant text-[#c8b49a] text-sm leading-none mt-0.5 shrink-0">
+                    0{i + 1}
+                  </span>
+                  <p className="font-inter text-[11px] text-[#666] leading-relaxed">{step}</p>
+                </div>
+              ))}
+            </div>
+
+            {/* Contact */}
+            <div className="flex items-center justify-between p-4 border border-[#1a1a1a] hover:border-[#c8b49a]/50 transition-colors">
+              <span className="font-inter text-sm text-[#f0ede8]">
+                Snapchat : <span className="text-[#c8b49a]">n2k.xi</span>
+              </span>
+              <span className="text-[#c8b49a] text-sm">→</span>
             </div>
           </motion.div>
         </>
